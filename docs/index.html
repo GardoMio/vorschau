@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="de">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<!-- Gardomio mark, cut from the report logo (assets/report/logo.png) -->
+		<link rel="icon" type="image/png" href="./favicon.png" />
+
+		<!-- set the colour scheme before the stylesheet loads (no flash); dark by default -->
+		<script>
+			try {
+				const theme = localStorage.getItem('color-scheme') === 'light' ? 'light' : 'dark';
+				document.documentElement.setAttribute('color-scheme', theme);
+			} catch (e) {
+				document.documentElement.setAttribute('color-scheme', 'dark');
+			}
+		</script>
+
+		<link rel="stylesheet" href="./styles/main.css" />
+		<link href="./_app/immutable/entry/start.Dgz-PkjT.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BAfxGf76.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BnTq5B8M.js" rel="modulepreload">
+		<link href="./_app/immutable/entry/app.BZAQwW-F.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/CphSgZaU.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/0.B_mFojfE.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/DY_y3zWW.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/2.CnEe0tLq.js" rel="modulepreload">
+		
+		<link href="./_app/immutable/assets/0.iDE62fU9.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/2.B5RDA8Gf.css" rel="stylesheet">
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents">
+			<script>
+				{
+					__sveltekit_1eezo1l = {
+						base: new URL(".", location).pathname.slice(0, -1)
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("./_app/immutable/entry/start.Dgz-PkjT.js"),
+						import("./_app/immutable/entry/app.BZAQwW-F.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element);
+					});
+				}
+			</script>
+		</div>
+	</body>
+</html>
